@@ -1,37 +1,81 @@
 # ChitChat
 
-ChitChat is a real-time chat application that allows users to communicate seamlessly through text messages. Built with modern web technologies, it provides an intuitive interface for users to connect and chat in real-time.
-
-## Live Demo
-
-Check out the live version of this project here: [ChitChat Live](https://chitchat-1-fwze.onrender.com)
-
+A full-stack chat application built with React, Node.js, Express, MongoDB, and Socket.IO.
 
 ## Features
 
+- User registration and login
 - Real-time messaging
-- User authentication
-- Group chat functionality
+- Group conversations
 - User profiles
-## Technologies Used
+- React-based client and Node.js backend
 
-Client: React JS
+## Technology
 
-Server: Node JS, Express JS
+- **Frontend:** React
+- **Backend:** Node.js, Express
+- **Realtime:** Socket.IO
+- **Database:** MongoDB / Mongoose
+- **Authentication:** JSON Web Tokens
+- **Password hashing:** bcryptjs
 
-Database: Mongo DB
+## Run locally
 
+### Prerequisites
 
-<h3>Usage</h3>
-</br>
-Register for a new account or log in with your existing credentials.</br>
-Create or join a chat room to start chatting in real-time.
+- Node.js and npm
+- MongoDB connection
+- Environment configuration for the backend
 
-<h3>Screenshot</h3>
+### Install dependencies
 
-<img width="954" alt="image" src="https://github.com/user-attachments/assets/e24f5e30-64db-43b4-87ff-6ef4680a503a">
-<img width="932" alt="image" src="https://github.com/user-attachments/assets/4aa87ef4-a974-4ce9-b30c-85882407cf2e">
+The root package defines the backend start script and a build script that installs frontend dependencies.
 
+```bash
+npm install
+```
 
+Install frontend dependencies:
 
+```bash
+npm install --prefix frontend
+```
+
+### Configure environment
+
+Create the backend environment file expected by the server and provide the MongoDB connection string, token secret, and any required port or client settings. Do not commit secrets.
+
+### Start the backend
+
+```bash
+npm start
+```
+
+For development with automatic restart:
+
+```bash
+npm run server
+```
+
+### Build the frontend
+
+```bash
+npm run build
+```
+
+## Repository structure
+
+- `backend/` — API and server-side application
+- `frontend/` — React client
+- `package.json` — root scripts and backend dependencies
+
+## Screenshots
+
+![ChitChat interface](https://github.com/user-attachments/assets/e24f5e30-64db-43b4-87ff-6ef4680a503a)
+
+![ChitChat conversation view](https://github.com/user-attachments/assets/4aa87ef4-a974-4ce9-b30c-85882407cf2e)
+
+## Live demo
+
+[Open ChitChat](https://chitchat-1-fwze.onrender.com)
 
